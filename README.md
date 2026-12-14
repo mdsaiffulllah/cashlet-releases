@@ -86,7 +86,7 @@ The newest version is always at
 
 | Version | Date | Highlights |
 | --- | --- | --- |
-| — | — | First public release coming soon |
+| [v1.0.0](https://github.com/mdsaiffulllah/cashlet-releases/releases/tag/v1.0.0) | 14 Dec 2026 | First release — wallets, income & expenses, dues, savings, budgets, reports, app lock, Drive backup |
 
 ## Feedback & support
 
