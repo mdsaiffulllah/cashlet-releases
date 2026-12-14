@@ -86,6 +86,7 @@ The newest version is always at
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [v1.1.0](https://github.com/mdsaiffulllah/cashlet-releases/releases/tag/v1.1.0) | 14 Dec 2026 | Push notifications (Android + web), in-app notifications inbox, local reminders, gold logo refresh — [Download APK](https://github.com/mdsaiffulllah/cashlet-releases/releases/download/v1.1.0/cashlet-v1.1.0.apk) (versionCode 44) |
 | [v1.0.0](https://github.com/mdsaiffulllah/cashlet-releases/releases/tag/v1.0.0) | 14 Dec 2026 | First release — wallets, income & expenses, dues, savings, budgets, reports, app lock, Drive backup |
 
 ## Feedback & support
